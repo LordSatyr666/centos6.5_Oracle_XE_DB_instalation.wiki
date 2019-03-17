@@ -76,7 +76,8 @@ connect SYSTEM/B8.volence@XE
 
 ====================================================================
 
-
+overeni spojeni napr datum 
+select sysdate from dual;
 
 
 
